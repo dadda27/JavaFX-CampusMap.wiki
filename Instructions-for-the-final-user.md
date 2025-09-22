@@ -49,6 +49,7 @@ To compile, run the command:
 ```
 javac @filename #eg. javac @arguments (on Linux) OR  javac “@arguments” (on Windows)
 ```
+If you don't get any error, you shall now see the directories structure containing the compiled _.class_ files.\
  
 4. **Generate the executable .jar file:**
 4. 0. Optional: create a new directory where to place the new .jar file. 
