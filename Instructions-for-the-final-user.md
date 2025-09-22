@@ -6,6 +6,7 @@ The following steps describe how to generate the executable .jar file from the c
 git clone https://github.com/dadda27/JavaFX-CampusMap.git
 ```
 All the repository files and directories shall be now cloned into your current directory\
+
 3.	**Compile the source files:** 
 Use the _javac_ (java compiler) command. 
 Example: 
@@ -53,7 +54,6 @@ javac @filename #eg. javac @arguments (on Linux) OR  javac “@arguments” (on 
 4. 0. Optional: create a new directory where to place the new .jar file. 
 4. 1. create the manifest.txt file mentioning the Main-Class: 
 > Main-Class: campusmap.CampusMap
-
 4. 2. Create the jar file using the jar command
 > IMPORTANT: In order to avoid errors and time-consuming troubleshoots. 
 > Move to the root directory which contains the packages. 
