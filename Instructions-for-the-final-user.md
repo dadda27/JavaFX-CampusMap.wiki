@@ -52,8 +52,8 @@ javac @filename #eg. javac @arguments (on Linux) OR  javac “@arguments” (on 
 If you don't get any error, you shall now see the directories structure containing the compiled _.class_ files.\
  
 4. **Generate the executable .jar file:**
- - Optional: create a new directory where to place the new .jar file.\
- - Create the manifest.txt file mentioning the Main-Class:\
+ - Optional: create a new directory where to place the new .jar file.
+ - Create the manifest.txt file mentioning the Main-Class:
 > Main-Class: campusmap.CampusMap
 >
 Leave a new blank line so the Manifest file can be read correctly.\
@@ -64,7 +64,7 @@ Leave a new blank line so the Manifest file can be read correctly.\
 > -	campusmap
 > -	map
 > -	residence
-Move to this folder and not in others.\
+> Move to this folder and not in others.\
  - Run the jar command: 
 ```
 jar cfmv campusmap.jar <path_to_manifest>\manifest.txt campusmap map residence
