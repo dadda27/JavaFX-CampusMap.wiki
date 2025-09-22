@@ -38,12 +38,12 @@ Eg. of a file argument (with no extension such as .txt) for this project:
 > <absolute_path_to_project_directory>\src\residence\Residence.java
 > <absolute_path_to_project_directory>\src\residence\ResidenceHall.java
 
-Where: 
--d <absolute_path_to_target_directory> Specify where to place generated class files. 
+Where:\
+_-d <path_to_target_directory>_ #Specify where to place generated class files\
 Javac should create it automatically. If not, create the directory first.
--sourcepath <absolute_path_to_project_directory>\src is the directory containing the source input files
--verbose outputs the details of the operation
-<absolute_path_to_project_directory>\src\...*.java are the source files to be compiled. 
+_-sourcepath <absolute_path_to_project_directory>\src_ is the directory containing the source input files
+_-verbose_ outputs the details of the operation
+_<absolute_path_to_project_directory>\src\...*.java_ are the source files to be compiled. 
 
 To compile, run the command: 
 ```
