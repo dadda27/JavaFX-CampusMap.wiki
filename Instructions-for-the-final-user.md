@@ -1,12 +1,12 @@
 To run this application, the executable .jar file shall be generated first. 
 The following steps describe how to generate the executable .jar file from the console / terminal: 
-0. 	Open the console or terminal and change directory to where you’d like to build the app
-1.	**Clone the project:** 
+1. 	Open the console or terminal and change directory to where you’d like to build the app
+2.	**Clone the project:** 
 ```
 git clone https://github.com/dadda27/JavaFX-CampusMap.git
 ```
 All the repository files and directories shall be now cloned into your current directory\
-2.	**Compile the source files:** 
+3.	**Compile the source files:** 
 Use the _javac_ (java compiler) command. 
 Example: 
 ```
@@ -49,12 +49,12 @@ To compile, run the command:
 javac @filename #eg. javac @arguments (on Linux) OR  javac “@arguments” (on Windows)
 ```
  
-3. **Generate the executable .jar file:**
-3. 0. Optional: create a new directory where to place the new .jar file. 
-3. 1. create the manifest.txt file mentioning the Main-Class: 
+4. **Generate the executable .jar file:**
+4. 0. Optional: create a new directory where to place the new .jar file. 
+4. 1. create the manifest.txt file mentioning the Main-Class: 
 > Main-Class: campusmap.CampusMap
 
-3. 2. Create the jar file using the jar command
+4. 2. Create the jar file using the jar command
 > IMPORTANT: In order to avoid errors and time-consuming troubleshoots. 
 > Move to the root directory which contains the packages. 
 > Eg. If you compiled the files in a new “.\classes\” directory, this one now contains the directories (packages): 
@@ -62,13 +62,13 @@ javac @filename #eg. javac @arguments (on Linux) OR  javac “@arguments” (on 
 > -	map
 > -	residence
 Move to this folder and not in others.\
-3. 3. Run the jar command: 
+4. 3. Run the jar command: 
 ```
 jar cfmv campusmap.jar <path_to_manifest>\manifest.txt campusmap map residence
 ```
 The new campusmap.jar file shall be now created 
 
-4. **Run the jar file**
+5. **Run the jar file**
 ```
 java -jar campusmap.jar
 ```
