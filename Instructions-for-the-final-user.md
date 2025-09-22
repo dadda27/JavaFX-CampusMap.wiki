@@ -21,7 +21,7 @@ The command in the example should work with no errors.
 Alternatively, to avoid listing all the javac options (eg. -d for target directory and more) and all the source files to be compiled, can be convenient to create a new argument file which will be passed to the javac command.\
 Eg. of a file argument (with no extension such as .txt) for this project:
 
-> -d <absolute_path_to_target_directory>
+> -d <absolute_path_to_target_directory>\
 > -sourcepath <absolute_path_to_project_directory>\src\
 > -verbose\
 > <absolute_path_to_project_directory>\src\campusmap\CampusMap.java
