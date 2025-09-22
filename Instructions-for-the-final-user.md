@@ -22,8 +22,8 @@ Alternatively, to avoid listing all the javac options (eg. -d for target directo
 Eg. of a file argument (with no extension such as .txt) for this project:
 
 > -d <absolute_path_to_target_directory>
-> -sourcepath <absolute_path_to_project_directory>\src
-> -verbose
+> -sourcepath <absolute_path_to_project_directory>\src\
+> -verbose\
 > <absolute_path_to_project_directory>\src\campusmap\CampusMap.java
 > <absolute_path_to_project_directory>\src\campusmap\CenterPoint.java
 > <absolute_path_to_project_directory>\src\campusmap\GeometryFormulas.java
