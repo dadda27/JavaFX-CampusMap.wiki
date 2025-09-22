@@ -16,7 +16,7 @@ javac -d <path_to_target_directory> .\src\campusmap\*.java .\src\map\*.java .\sr
 Where:\
 _-d <path_to_target_directory>_ #Specify where to place generated class files\
 In some cases (i.e. using Powershell 5.0) the _-d_ option doesn’t generate automatically the new directory.
-Make sure that the target folder is created first. 
+Make sure that the target folder is created first.\
 The command in the example should work with no errors.
 
 Alternatively, to avoid listing all the javac options (eg. -d for target directory and more) and all the source files to be compiled, can be convenient to create a new argument file which will be passed to the javac command.\
