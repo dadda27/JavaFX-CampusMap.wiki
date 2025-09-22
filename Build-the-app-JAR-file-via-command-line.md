@@ -7,7 +7,7 @@ git clone https://github.com/dadda27/JavaFX-CampusMap.git
 ```
 All the repository files and directories shall be now cloned into your current directory
 
-3.	**Compile the source files:**\ 
+3.	**Compile the source files:**
 Use the _javac_ (java compiler) command. 
 Example: 
 ```
