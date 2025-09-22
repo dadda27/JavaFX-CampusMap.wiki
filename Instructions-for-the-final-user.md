@@ -40,9 +40,9 @@ Eg. of a file argument (with no extension such as .txt) for this project:
 
 Where:\
 _-d <path_to_target_directory>_ #Specify where to place generated class files\
-Javac should create it automatically. If not, create the directory first.
-_-sourcepath <absolute_path_to_project_directory>\src_ is the directory containing the source input files
-_-verbose_ outputs the details of the operation
+Javac should create it automatically. If not, create the directory first.\
+_-sourcepath <absolute_path_to_project_directory>\src_ is the directory containing the source input files\
+_-verbose_ outputs the details of the operation\
 _<absolute_path_to_project_directory>\src\...*.java_ are the source files to be compiled. 
 
 To compile, run the command: 
