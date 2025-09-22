@@ -55,6 +55,8 @@ If you don't get any error, you shall now see the directories structure containi
 4. 1. Optional: create a new directory where to place the new .jar file. 
 4. 2. create the manifest.txt file mentioning the Main-Class: 
 > Main-Class: campusmap.CampusMap
+>
+Leave a new blank line so the Manifest file can be read correctly.\
 4. 3. Create the jar file using the jar command
 > IMPORTANT: In order to avoid errors and time-consuming troubleshoots. 
 > Move to the root directory which contains the packages. 
