@@ -5,7 +5,7 @@ The following steps describe how to generate the executable .jar file from the c
 ```
 git clone https://github.com/dadda27/JavaFX-CampusMap.git
 ```
-All the repository files and directories shall be now cloned into your current directory
+All the repository files and directories shall be now cloned into your current directory\
 2.	**Compile the source files:** 
 Use the _javac_ (java compiler) command. 
 Example: 
@@ -14,28 +14,28 @@ javac -d <path_to_target_directory> .\src\campusmap\*.java .\src\map\*.java .\sr
 ```
 Where: 
 -d <absolute_path_to_target_directory> #Specify where to place generated class files
-In some cases (like in my case using Powershell) the -d option doesn’t generate automatically the new directory. Make sure that the target folder is created first. 
-The command in the example should work with no errors. 
+In some cases (i.e. using Powershell 5.0) the _-d_ option doesn’t generate automatically the new directory. Make sure that the target folder is created first.\ 
+The command in the example should work with no errors.
 
 Alternatively, to avoid listing all the javac options (eg. -d for target directory and more) and all the source files to be compiled, can be convenient to create a new argument file which will be passed to the javac command. 
 Eg. of a file argument (with no extension such as .txt) for this project:
 
--d <absolute_path_to_target_directory>
--sourcepath <absolute_path_to_project_directory>\src
--verbose
-<absolute_path_to_project_directory>\src\campusmap\CampusMap.java
-<absolute_path_to_project_directory>\src\campusmap\CenterPoint.java
-<absolute_path_to_project_directory>\src\campusmap\GeometryFormulas.java
-<absolute_path_to_project_directory>\src\campusmap\MassSystem.java
-<absolute_path_to_project_directory>\src\campusmap\WeightedPoint.java
-<absolute_path_to_project_directory>\src\map\AbstractMapLabelledShape.java
-<absolute_path_to_project_directory>\src\map\Map.java
-<absolute_path_to_project_directory>\src\map\MapBuilding.java
-<absolute_path_to_project_directory>\src\map\MapStreet.java
-<absolute_path_to_project_directory>\src\map\PathGeometryUtils.java
-<absolute_path_to_project_directory>\src\map\PathLineSegment.java
-<absolute_path_to_project_directory>\src\residence\Residence.java
-<absolute_path_to_project_directory>\src\residence\ResidenceHall.java
+> -d <absolute_path_to_target_directory>
+> -sourcepath <absolute_path_to_project_directory>\src
+> -verbose
+> <absolute_path_to_project_directory>\src\campusmap\CampusMap.java
+> <absolute_path_to_project_directory>\src\campusmap\CenterPoint.java
+> <absolute_path_to_project_directory>\src\campusmap\GeometryFormulas.java
+> <absolute_path_to_project_directory>\src\campusmap\MassSystem.java
+> <absolute_path_to_project_directory>\src\campusmap\WeightedPoint.java
+> <absolute_path_to_project_directory>\src\map\AbstractMapLabelledShape.java
+> <absolute_path_to_project_directory>\src\map\Map.java
+> <absolute_path_to_project_directory>\src\map\MapBuilding.java
+> <absolute_path_to_project_directory>\src\map\MapStreet.java
+> <absolute_path_to_project_directory>\src\map\PathGeometryUtils.java
+> <absolute_path_to_project_directory>\src\map\PathLineSegment.java
+> <absolute_path_to_project_directory>\src\residence\Residence.java
+> <absolute_path_to_project_directory>\src\residence\ResidenceHall.java
 
 Where: 
 -d <absolute_path_to_target_directory> Specify where to place generated class files. 
@@ -49,31 +49,26 @@ To compile, run the command:
 javac @filename #eg. javac @arguments (on Linux) OR  javac “@arguments” (on Windows)
 ```
  
-3)	Generate the executable .jar file:
-3.0) Optional: create a new directory where to place the new .jar file. 
-3.1) create the manifest.txt file mentioning the Main-Class: 
-“Main-Class: campusmap.CampusMap”
+3. **Generate the executable .jar file:**
+3. 0. Optional: create a new directory where to place the new .jar file. 
+3. 1. create the manifest.txt file mentioning the Main-Class: 
+> Main-Class: campusmap.CampusMap
 
-
-
-
-
-
-3.2) Create the jar file using the jar command
-IMPORTANT: In order to avoid errors and time-consuming troubleshoots. 
-Move to the root directory which contains the packages. 
-Eg. If you compiled the files in a new “.\classes\” directory, this one now contains the directories (packages): 
--	campusmap
--	map
--	residence
-Move to this folder and not in others.
-3.3) Run the jar command: 
+3. 2. Create the jar file using the jar command
+> IMPORTANT: In order to avoid errors and time-consuming troubleshoots. 
+> Move to the root directory which contains the packages. 
+> Eg. If you compiled the files in a new “.\classes\” directory, this one now contains the directories (packages): 
+> -	campusmap
+> -	map
+> -	residence
+Move to this folder and not in others.\
+3. 3. Run the jar command: 
 ```
 jar cfmv campusmap.jar <path_to_manifest>\manifest.txt campusmap map residence
 ```
 The new campusmap.jar file shall be now created 
 
-4)	Run the jar file
+4. **Run the jar file**
 ```
 java -jar campusmap.jar
 ```
