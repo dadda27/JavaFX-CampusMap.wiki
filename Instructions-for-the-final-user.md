@@ -1,13 +1,13 @@
 To run this application, the executable .jar file shall be generated first. 
 The following steps describe how to generate the executable .jar file from the console / terminal: 
-1. 0. 	Open the console or terminal and change directory to where you’d like to build the app
-1. 1.	Clone the project: 
+0. 	Open the console or terminal and change directory to where you’d like to build the app
+1.	**Clone the project:** 
 ```
 git clone https://github.com/dadda27/JavaFX-CampusMap.git
 ```
 All the repository files and directories shall be now cloned into your current directory
-2)	Compile the source files: 
-Use the javac (java compiler) command. 
+2.	**Compile the source files:** 
+Use the _javac_ (java compiler) command. 
 Example: 
 ```
 javac -d <path_to_target_directory> .\src\campusmap\*.java .\src\map\*.java .\src\residence\*.java
