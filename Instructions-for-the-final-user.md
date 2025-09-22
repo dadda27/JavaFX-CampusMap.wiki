@@ -13,8 +13,8 @@ Example:
 ```
 javac -d <path_to_target_directory> .\src\campusmap\*.java .\src\map\*.java .\src\residence\*.java
 ```
-Where: 
--d <absolute_path_to_target_directory> #Specify where to place generated class files
+Where:\
+-d <absolute_path_to_target_directory> #Specify where to place generated class files\
 In some cases (i.e. using Powershell 5.0) the _-d_ option doesn’t generate automatically the new directory. Make sure that the target folder is created first.\ 
 The command in the example should work with no errors.
 
